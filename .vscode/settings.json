@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+
+  "[dart]": {
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true
+  },
+
+  // Opcionales pero recomendados
+  "dart.lineLength": 100,
+  "editor.trimAutoWhitespace": false
+}
